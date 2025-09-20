@@ -1,0 +1,181 @@
+body {
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+
+}
+
+header{
+    height: 50px;
+    background-color:grey;
+    color:aliceblue;
+    display: flex;
+    align-items: center;
+    padding-left: 25px;
+}
+
+.cara {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    object-fit: scale-down; /* 🔹 Se adapta sin deformarse */
+    object-position: top;   /* 🔹 Alinea la cara arriba */
+    border: 3px solid #ccc;
+  }
+.ParteUno{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    height: calc(100vh - 65px);
+    background: linear-gradient(to bottom, gray, black);
+    color: white;
+
+}
+
+.marco-Perfil{
+    
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 375px;
+    background-color:white;
+    color: black;
+    margin-top: 100px;
+    border-radius: 10px; /* Bordes redondeados suaves */
+}
+
+.marco-fotoPerfil{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:50%;
+    height: 315px;
+    padding: 30px;
+    background-color:darkgray;
+    border-radius: 10px; /* Bordes redondeados suaves */
+}
+
+.ajustar-precentacion {
+    display: flex;
+    justify-content: center; /* Centra los elementos horizontalmente */
+    align-items: center; /* Centra los elementos verticalmente */
+    font-size: 20px; /* Tamaño de fuente */
+    height: 50vh; /* Opcional: Establece la altura al 100% de la ventana para que funcione el centrado vertical */
+    text-align: center;
+}
+
+
+.precentacion{
+
+    text-align: center; /* Centra el texto específicamente dentro de este párrafo */
+    margin: 10px; /* Elimina márgenes innecesarios si los hay */
+
+}
+
+.ParteDos{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 20px;
+    height: calc(100vh - 65px);
+    background-image: url("https://img.freepik.com/vector-gratis/vector-fondo-estampado-azul-verde_53876-77851.jpg"); /* Correcta sintaxis de URL */
+    background-size: cover; /* Asegura que la imagen cubra toda el área del fondo */
+    background-position: center; /* Centra la imagen dentro del contenedor */
+    background-repeat: no-repeat; /* Evita que la imagen se repita si es más pequeña que el área */
+    padding: 10px; 
+    color: white;
+
+}
+
+.conocimiento{
+    
+    text-align: center;
+}
+.texto-presentacion {    
+    width: 30%; /* Ancho para cada columna */
+    text-align: center;
+    margin: 10px;
+    font-size: 1.1em;
+    color: white;
+    padding: 20px; /* Agregar padding interno */
+    background-color: rgba(0, 0, 0, 0.4); /* Agregar fondo para el recuadro */
+    border-radius: 10px; /* Agregar bordes redondeados */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Agregar sombra */
+}
+.table-container {
+    width: 100%;
+    text-align: center;
+}
+.iconConocimientos {
+    width: 100px;  /* mismo tamaño para todos */
+    height: 100px;
+}
+
+.ParteTres{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    height: calc(100vh - 65px);
+    background: linear-gradient(to bottom,black ,gray );
+    align-items: center;
+    
+
+}
+
+.cuadroContacto{
+    width: 500px;
+    height: 300px;
+    margin-top: 5vh;
+    color: white;
+    display: flex; /* Hace que el cuadro sea un contenedor flex */
+    flex-direction: column; /* Alinea los elementos de arriba a abajo */
+    justify-content: center; /* Centra los elementos verticalmente */
+    align-items: center; /* Centra los elementos horizontalmente */
+    margin-top: 50px;
+    border-radius: 10px; /* Bordes redondeados suaves */
+    padding: 20px; /* Agregar padding interno */
+    background-color: rgba(0, 0, 0, 0.4); /* Agregar fondo para el recuadro */
+    border-radius: 10px; /* Agregar bordes redondeados */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Agregar sombra */
+}
+
+
+.ajusteVisual{  
+    
+    text-align: center; /* Centra el texto específicamente dentro de este párrafo */
+    margin: 10px; /* Elimina márgenes innecesarios si los hay */
+    font-size: 1.1em;
+    color: white;
+}
+
+input {
+    width: 80%; /* Ajusta el ancho del input para que no ocupe todo el espacio */
+    padding: 8px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 4px;
+}
+button{
+    
+    margin-top: 10px;
+}
+.centro-contenido {
+    text-align: center; /* Centra el contenido dentro de la celda */
+    
+}
+.icon {
+    width: 80px;  /* mismo tamaño para todos */
+    height: 80px;
+    display: block;
+    margin: 0 auto 10px auto; /* centrado y espacio con el texto */
+}
+.estilo{
+    display: block; 
+    margin-top: 5px;
+    font-size: 16px;
+
+}
